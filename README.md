@@ -1,0 +1,1 @@
+# animated-gradient-text-effect-pure-css
